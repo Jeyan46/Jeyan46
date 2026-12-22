@@ -1,16 +1,20 @@
-## Hi there 👋
+#### Hi, I'm Sri Jeyan 👋
 
-<!--
-**Jeyan46/Jeyan46** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Software Developer
 
-Here are some ideas to get you started:
+🎓 B.Tech Artificial Intelligence and Data Science
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+- Python
+- HTML & CSS
+- JavaScript
+- Excel
+
+### Projects
+- AI Based Quality Education Support System
+- Heart Disease Prediction System
+
+### Currently Learning
+- React.js
+- Node.js
+- MongoDB
